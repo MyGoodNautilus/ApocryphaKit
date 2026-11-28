@@ -1,0 +1,7 @@
+*.exe
+*.dll
+*.pck
+*.zip
+*.log
+Mods/
+ApocryphaKit/install-info.json
