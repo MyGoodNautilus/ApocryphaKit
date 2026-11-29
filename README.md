@@ -3,7 +3,9 @@
 Mod loader for **IRON EDEN**. Adds a **MODS** button to the main menu and injects the mods you need.
 
 **NOTE:**
-- This mod will work with any version of the game, past and future, and likely doesn't require updates. If a major game update happens that changes the structure massively, this will be fixed within 5-8 days.
+- This modloader will work with any version of the game, past and future, and likely doesn't require updates. If a major game update happens that changes the structure massively, this will be fixed within 5-8 days.
+- This does not imply that mods will be version-compatible, as the API changes constantly between major releases.
+
 ---
 
 ## Disclaimer
