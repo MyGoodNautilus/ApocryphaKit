@@ -4,7 +4,7 @@ title ApocryphaKit - install
 pushd "%~dp0"
 
 echo ==========================================
-echo   ApocryphaKit - IRON EDEN mod loader
+echo   ApocryphaKit - IRON EDEN mod loader - By Sir Nautilus or My Good Nautilus or Mammoth or whoever he is
 echo ==========================================
 echo.
 
